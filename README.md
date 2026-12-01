@@ -15,6 +15,7 @@ Auto-Updated with LeetHub
 | [0118-pascals-triangle](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0120-triangle) |
 | [0152-maximum-product-subarray](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
+| [0264-ugly-number-ii](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0264-ugly-number-ii) |
 | [0396-rotate-function](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0396-rotate-function) |
 | [0474-ones-and-zeroes](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0474-ones-and-zeroes) |
 | [0486-predict-the-winner](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
@@ -842,6 +843,7 @@ Auto-Updated with LeetHub
 | [0231-power-of-two](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0264-ugly-number-ii) |
 | [0326-power-of-three](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0342-power-of-four) |
 | [0396-rotate-function](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0396-rotate-function) |
@@ -968,6 +970,7 @@ Auto-Updated with LeetHub
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0023-merge-k-sorted-lists) |
+| [0264-ugly-number-ii](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0264-ugly-number-ii) |
 | [0407-trapping-rain-water-ii](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0407-trapping-rain-water-ii) |
 | [0794-swim-in-rising-water](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0794-swim-in-rising-water) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -1058,6 +1061,7 @@ Auto-Updated with LeetHub
 | [0202-happy-number](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
+| [0264-ugly-number-ii](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0264-ugly-number-ii) |
 | [0290-word-pattern](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0290-word-pattern) |
 | [0756-pyramid-transition-matrix](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0756-pyramid-transition-matrix) |
 | [0840-magic-squares-in-grid](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/0840-magic-squares-in-grid) |
