@@ -507,6 +507,7 @@ Auto-Updated with LeetHub
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
@@ -808,6 +809,7 @@ Auto-Updated with LeetHub
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 | [3884-first-matching-character-from-both-ends](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/iamarghamallick/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
